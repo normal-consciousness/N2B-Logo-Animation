@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #5e17eb;
+      }
+
+      .cls-2 {
+        font-family: ArialMT, Arial;
+        font-size: 690.1px;
+        letter-spacing: -.1em;
+      }
+    </style>
+  </defs>
+  <g id="Purple_-_White" data-name="Purple - White">
+    <text class="cls-2" transform="translate(-17.12 498.05)"><tspan x="0" y="0">2</tspan></text>
+    <path class="cls-1" d="M330.07,498.11h24.11c-.06-19.4-.13-38.79-.19-58.19-8.22-.04-16.44-.09-24.66-.13l.74,58.32Z"/>
+  </g>
+</svg>
